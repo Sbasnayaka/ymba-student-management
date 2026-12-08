@@ -2,15 +2,17 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { LayoutDashboard, Users, BookOpen, GraduationCap, LogOut, Sun, Moon } from "lucide-react";
+import { LayoutDashboard, Users, BookOpen, GraduationCap, LogOut, Sun, Moon, ShieldAlert } from "lucide-react";
 import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
+
 
 const navItems = [
   { name: "Dashboard", href: "/admin/dashboard", icon: LayoutDashboard },
   { name: "Students", href: "/admin/students", icon: Users },
   { name: "Courses", href: "/admin/courses", icon: BookOpen },
   { name: "Enrollments", href: "/admin/enrollments", icon: GraduationCap },
+  { name: "Audit Logs", href: "/admin/audit-logs", icon: ShieldAlert },
 ];
 
 export function AdminSidebar() {
@@ -27,8 +29,8 @@ export function AdminSidebar() {
   return (
     <aside className="w-64 bg-sidebar border-r border-border h-screen flex flex-col fixed left-0 top-0 transition-colors duration-300">
       <div className="p-6 flex items-center gap-3">
-        <div className="h-10 w-10 bg-lime rounded-xl flex items-center justify-center text-foreground">
-          <GraduationCap size={24} />
+        <div className="h-10 w-10 bg-lime rounded-xl flex items-center justify-center text-[#111110]">
+            <GraduationCap size={24} />
         </div>
         <span className="font-bold text-lg text-foreground">YMBA Admin</span>
       </div>
@@ -43,11 +45,13 @@ export function AdminSidebar() {
               className={cn(
                 "flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-sm font-medium",
                 isActive
-                  ? "bg-lime text-foreground"
-                  : "text-muted hover:bg-card hover:text-foreground"
+                  ? "bg-lime text-[#111110] dark:text-[#151613]"
+                    : "text-muted hover:bg-card hover:text-foreground"
               )}
             >
-              <item.icon size={20} />
+              <item.icon
+                size={20}
+                  className={isActive ? "text-[#111110] dark:text-[#151613]" : ""}/>
               {item.name}
             </Link>
           );

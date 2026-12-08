@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { Search, Plus, Edit, Trash2 } from "lucide-react";
+import { Search, Plus, Edit, Trash2, Download } from "lucide-react";
 
 export default function StudentsPage() {
   const [students, setStudents] = useState<any[]>([]);
@@ -43,13 +43,22 @@ export default function StudentsPage() {
     <div>
       <div className="flex justify-between items-center mb-6">
         <h1 className="text-3xl font-bold text-foreground">Students</h1>
-        <Link
-          href="/admin/students/new"
-          className="flex items-center gap-2 bg-foreground text-background px-4 py-2 rounded-xl font-medium hover:opacity-90 transition-opacity"
-        >
-          <Plus size={18} /> Add Student
-        </Link>
+          <a
+            href="/api/admin/students/export"
+            download
+            className="flex items-center gap-2 bg-card border border-border text-foreground px-4 py-2 rounded-xl font-medium hover:bg-background transition-colors"
+          >
+            <Download size={18} /> Export CSV
+          </a>
+          <Link
+            href="/admin/students/new"
+            className="flex items-center gap-2 bg-foreground text-background px-4 py-2 rounded-xl font-medium hover:opacity-90 transition-opacity"
+          >
+            <Plus size={18} /> Add Student
+          </Link>
       </div>
+      
+      
 
       <div className="bg-card border border-border rounded-2xl p-6">
         <div className="relative mb-6">
