@@ -27,6 +27,18 @@
   --muted: #B9BBAF;
 }
 
+/* Light Mode - Selected Text */
+::selection {
+  background-color: #EEFEB7;
+  color: #111110;
+}
+
+/* Dark Mode - Selected Text */
+.dark ::selection {
+  background-color: #EEFEB7;
+  color: #151613;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-card: var(--card);
