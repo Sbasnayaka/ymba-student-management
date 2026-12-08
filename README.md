@@ -38,13 +38,13 @@ A full-stack Student Management System built for the YMBA FutureGen Technical As
 1. Clone the repository:
 
    ```bash
-   git clone <YOUR_GITHUB_REPOSITORY_URL>
+   git clone https://github.com/Sbasnayaka/ymba-student-management.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd <YOUR_PROJECT_DIRECTORY>
+   cd <YOUR_PROJECT_DIRECTORY\ymba-student-management>
    ```
 
 3. Create a `.env` file in the root directory using `.env.example` as a template.
