@@ -1,26 +1,65 @@
 @import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Light Mode Tokens */
+  --background: #F6F6F6;
+  --card: #FFFFFF;
+  --foreground: #111110;
+  --lime: #EEFEB7;
+  --orange: #F59553;
+  --peach: #FFEFE2;
+  --border: #D9D9D9;
+  --sidebar: #FFFFFF;
+  --muted: #6B7280;
+}
+
+.dark {
+  /* Dark Mode Tokens */
+  --background: #151613;
+  --card: #20221F;
+  --foreground: #F8F8F2;
+  --lime: #EEFEB7;
+  --orange: #F59553;
+  --peach: #49382E;
+  --border: #393B34;
+  --sidebar: #090A08;
+  --muted: #B9BBAF;
+}
+
+/* Light Mode - Selected Text */
+::selection {
+  background-color: #EEFEB7;
+  color: #111110;
+}
+
+/* Dark Mode - Selected Text */
+.dark ::selection {
+  background-color: #EEFEB7;
+  color: #151613;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-card: var(--card);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-lime: var(--lime);
+  --color-orange: var(--orange);
+  --color-peach: var(--peach);
+  --color-border: var(--border);
+  --color-sidebar: var(--sidebar);
+  --color-muted: var(--muted);
+  
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    border-color: var(--border);
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
 }
