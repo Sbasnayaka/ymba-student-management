@@ -28,7 +28,7 @@ export default async function AdminDashboardPage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {cards.map((card, idx) => (
           <div key={idx} className="bg-card border border-border p-6 rounded-3xl shadow-sm flex items-center gap-6">
-            <div className={`h-16 w-16 ${card.color} rounded-2xl flex items-center justify-center text-background`}>
+            <div className={`h-16 w-16 ${card.color} rounded-2xl flex items-center justify-center text-[#111110] dark:text-[#F8F8F2]`}>
               <card.icon size={32} />
             </div>
             <div>
