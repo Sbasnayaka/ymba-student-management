@@ -29,8 +29,8 @@ export function AdminSidebar() {
   return (
     <aside className="w-64 bg-sidebar border-r border-border h-screen flex flex-col fixed left-0 top-0 transition-colors duration-300">
       <div className="p-6 flex items-center gap-3">
-        <div className="h-10 w-10 bg-lime rounded-xl flex items-center justify-center text-foreground">
-          <GraduationCap size={24} />
+        <div className="h-10 w-10 bg-lime rounded-xl flex items-center justify-center text-[#111110]">
+            <GraduationCap size={24} />
         </div>
         <span className="font-bold text-lg text-foreground">YMBA Admin</span>
       </div>

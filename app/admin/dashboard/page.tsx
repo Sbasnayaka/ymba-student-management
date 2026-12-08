@@ -29,7 +29,7 @@ export default async function AdminDashboardPage() {
         {cards.map((card, idx) => (
           <div key={idx} className="bg-card border border-border p-6 rounded-3xl shadow-sm flex items-center gap-6">
             <div className={`h-16 w-16 ${card.color} rounded-2xl flex items-center justify-center text-[#111110] dark:text-[#F8F8F2]`}>
-              <card.icon size={32} />
+              <card.icon size={32}  className={card.title === "Total Students" ? "text-[#111110]" : undefined}/>
             </div>
             <div>
               <p className="text-sm font-medium text-muted">{card.title}</p>
