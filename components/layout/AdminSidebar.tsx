@@ -2,15 +2,17 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { LayoutDashboard, Users, BookOpen, GraduationCap, LogOut, Sun, Moon } from "lucide-react";
+import { LayoutDashboard, Users, BookOpen, GraduationCap, LogOut, Sun, Moon, ShieldAlert } from "lucide-react";
 import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
+
 
 const navItems = [
   { name: "Dashboard", href: "/admin/dashboard", icon: LayoutDashboard },
   { name: "Students", href: "/admin/students", icon: Users },
   { name: "Courses", href: "/admin/courses", icon: BookOpen },
   { name: "Enrollments", href: "/admin/enrollments", icon: GraduationCap },
+  { name: "Audit Logs", href: "/admin/audit-logs", icon: ShieldAlert },
 ];
 
 export function AdminSidebar() {
