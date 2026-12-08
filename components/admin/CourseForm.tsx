@@ -15,17 +15,23 @@ const formSchema = z.object({
   isActive: z.boolean().default(true),
 });
 
-type FormData = z.infer<typeof formSchema>;
+type FormInput = z.input<typeof formSchema>;
+type FormData = z.output<typeof formSchema>;
 
 export function CourseForm({ initialData, isEdit = false }: { initialData?: any; isEdit?: boolean }) {
   const router = useRouter();
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
-  const { register, handleSubmit, formState: { errors } } = useForm<FormData>({
-    resolver: zodResolver(formSchema),
-    defaultValues: initialData || { isActive: true },
-  });
+  const {
+  register,
+  handleSubmit,
+  formState: { errors },
+} = useForm<FormInput, any, FormData>({
+  resolver: zodResolver(formSchema),
+  defaultValues: initialData || { isActive: true },
+});
+
 
   const onSubmit = async (data: FormData) => {
     setLoading(true);
