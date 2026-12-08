@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: ymba_db
+    restart: always
+    environment:
+      POSTGRES_USER: ymba_user
+      POSTGRES_PASSWORD: ymba_password
+      POSTGRES_DB: ymba_student_management
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ymba_user -d ymba_student_management"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:
