@@ -1,6 +1,7 @@
+/** @type {import('next').NextConfig} */
 const nextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "standalone",
+  cacheComponents: false,
 };
 
 export default nextConfig;

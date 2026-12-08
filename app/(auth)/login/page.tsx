@@ -76,8 +76,8 @@ export default function LoginPage() {
 
       <div className="w-full max-w-md bg-card border border-border rounded-3xl p-8 shadow-sm">
         <div className="flex flex-col items-center mb-8">
-          <div className="h-12 w-12 bg-lime rounded-2xl flex items-center justify-center mb-4 text-foreground">
-            <GraduationCap size={28} />
+          <div className="h-12 w-12 bg-lime rounded-2xl flex items-center justify-center mb-4 text-[#111110]">
+              <GraduationCap size={28} />
           </div>
           <h1 className="text-2xl font-bold text-foreground">Welcome back</h1>
           <p className="text-muted mt-2 text-sm">Sign in to your account</p>

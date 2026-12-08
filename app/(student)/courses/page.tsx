@@ -1,3 +1,5 @@
+﻿export const dynamic = "force-dynamic";
+
 import { prisma } from "@/lib/prisma";
 import { getAccessToken } from "@/lib/auth/cookies";
 import { verifyAccessToken } from "@/lib/auth/tokens";

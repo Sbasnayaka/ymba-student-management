@@ -1,3 +1,5 @@
+﻿export const dynamic = "force-dynamic";
+
 import { Users, BookOpen, GraduationCap } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 

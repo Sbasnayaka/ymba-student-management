@@ -1,3 +1,5 @@
+﻿export const dynamic = "force-dynamic";
+
 import { prisma } from "@/lib/prisma";
 import { getAccessToken } from "@/lib/auth/cookies";
 import { verifyAccessToken } from "@/lib/auth/tokens";
@@ -28,7 +30,7 @@ export default async function StudentDashboard() {
   return (
     <div>
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-foreground">Hi {student.firstName} 👋</h1>
+        <h1 className="text-3xl font-bold text-foreground">Hi {student.firstName} ðŸ‘‹</h1>
         <p className="text-muted mt-1">Welcome back to your learning dashboard.</p>
       </div>
 

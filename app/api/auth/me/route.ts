@@ -1,3 +1,5 @@
+﻿export const dynamic = "force-dynamic";
+
 import { NextResponse } from "next/server";
 import { verifyAccessToken } from "@/lib/auth/tokens";
 import { getAccessToken } from "@/lib/auth/cookies";

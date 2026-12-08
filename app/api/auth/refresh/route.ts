@@ -1,3 +1,5 @@
+﻿export const dynamic = "force-dynamic";
+
 import { NextRequest } from "next/server";
 import { getRefreshToken, setAuthCookies, clearAuthCookies } from "@/lib/auth/cookies";
 import { verifyRefreshToken, signAccessToken, signRefreshToken } from "@/lib/auth/tokens";
