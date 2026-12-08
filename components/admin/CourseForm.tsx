@@ -29,7 +29,16 @@ export function CourseForm({ initialData, isEdit = false }: { initialData?: any;
   formState: { errors },
 } = useForm<FormInput, any, FormData>({
   resolver: zodResolver(formSchema),
-  defaultValues: initialData || { isActive: true },
+  defaultValues: isEdit
+  ? initialData
+  : {
+      code: "",
+      title: "",
+      description: "",
+      credits: undefined,
+      capacity: undefined,
+      isActive: true,
+    },
 });
 
 
